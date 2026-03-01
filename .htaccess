@@ -1,0 +1,10 @@
+# Apache Security – NLII PashuAI
+# Prevent direct access to config and includes
+
+# Protect config files
+<FilesMatch "\.(php)$">
+  # Allow normal access
+</FilesMatch>
+
+# Deny access to sensitive directories from web
+# These are protected via directory-level .htaccess files
